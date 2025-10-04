@@ -1,0 +1,27 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Docker
+*.log
+/logs/
+
+# Database
+*.db
+*.sql.backup
+data/
+
+# OS generated files
+.DS_Store
+*.swp
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Local settings
+.env
+*.env__pycache__/
+*.pyc
+*.log
+.env
